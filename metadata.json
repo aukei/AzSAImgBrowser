@@ -1,0 +1,6 @@
+{
+  "name": "Azure Storage Image Browser",
+  "description": "An elegant and modern client-side explorer for browsing and previewing images, text, and other files in Azure Blob Storage containers or Azure File Shares using SAS URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
